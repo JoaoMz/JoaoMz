@@ -1,7 +1,7 @@
 # Olá, eu sou João Vitor 👋
 Desenvolvedor Python | Automação
 
-💻 Estudando Django,HTML/CSS, MYSQL e Linux.
+💻 Estudando Python,Django,HTML/CSS, MYSQL e Linux.
 
 ## 🛠 Tecnologias
 ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
